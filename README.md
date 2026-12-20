@@ -5,6 +5,8 @@
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/thx93/mcp-weather-server)
 [![MCPRush](https://mcprush.com/badge/thx93-weather-mcp/compact.svg)](https://mcprush.com/to/thx93-weather-mcp?ref=badge)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-thx93-mcp-weather-server-06bfd020/badge.svg)](https://www.tensorblock.co/mcp/servers/github-thx93-mcp-weather-server-06bfd020)
+
 A minimal [Model Context Protocol](https://modelcontextprotocol.io) server that
 exposes US weather data from the
 [National Weather Service API](https://www.weather.gov/documentation/services-web-api)
